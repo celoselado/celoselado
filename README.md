@@ -15,8 +15,9 @@ Estudante de **Ciência da Computação na UNINOVE** (4º semestre, noturno), em
 ## Projetos em destaque
 
 - **[IncluiJobs](https://github.com/IncluiJobs/PI-IncluiJobs)** — plataforma que conecta grupos vulneráveis a empresas com vagas voltadas à inclusão e diversidade.
-- **[Plataforma de teleconsultas — Challenge Hospital das Clínicas](https://github.com/celoselado/Challenge-HospitalDasClinicas)** — solução para reduzir o absenteísmo em saúde digital e apoiar usuários com dificuldades tecnológicas. [Demo](https://celoselado.github.io/Challenge-HospitalDasClinicas/)
-- **[HidrataAlerta](https://github.com/celoselado/Global-Solution-HidrataAlerta)** — aplicativo educativo e preventivo para proteção da população durante ondas de calor extremo. [Demo](https://celoselado.github.io/Global-Solution-HidrataAlerta/)
+- **[Plataforma de teleconsultas — Challenge Hospital das Clínicas](https://github.com/celoselado/Challenge-HospitalDasClinicas)** — solução para reduzir o absenteísmo em saúde digital e apoiar usuários com dificuldades tecnológicas. [Demo](https://challenge-hospital-das-clinicas.vercel.app)
+- **[HidrataAlerta](https://github.com/celoselado/Global-Solution-HidrataAlerta)** — aplicativo educativo e preventivo para proteção da população durante ondas de calor extremo.
+- **[Blog Pessoal](https://github.com/celoselado/Blog-Pessoal)** — API REST em Java/Spring com JWT e MySQL, com [front-end em React/TypeScript](https://github.com/celoselado/BlogPessoal-FrontEnd).
 - **[Portfólio](https://celoselado.github.io)** — meu site pessoal com projetos e trajetória. ([código](https://github.com/celoselado/celoselado.github.io))
 
 ## Contato
