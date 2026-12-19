@@ -1,68 +1,25 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=celoselado.celoselado" />
+# Olá, eu sou Marcelo Alexandre 👋
 
-<h1 align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Marcelo+Alexandre!😊;&color=8A2BE2" />
-</h1>
+Estudante de **Ciência da Computação na UNINOVE** (4º semestre, noturno), em busca de **estágio em Desenvolvimento de Software** — também aberto a oportunidades júnior/trainee.
 
-<h3 align="center">A codelover software developer from Brasil SP</h3>
+- 🎓 Formado **Desenvolvedor Java Full-Stack** pela **Generation Brasil** (2023)
+- 💼 Atualmente estagiário de relatórios na **Prefeitura de São Paulo**, trabalhando com **Power BI e dados**
+- 📍 São Paulo, Brasil
 
-<br/>
+## Tecnologias
 
-<div align="center">
+- **Back-end:** Java, Spring, API REST, MySQL, SQL, Python
+- **Front-end:** JavaScript, TypeScript, React, HTML, CSS
+- **Ferramentas e dados:** Git, GitHub, Power BI
 
-  🏅 Graduated by **Generation Brasil** 
-  
-  🛠️ I’m currently studying Computer Science at **São Judas Tadeu**
+## Projetos em destaque
 
-  
-</div>
+- **[IncluiJobs](https://github.com/IncluiJobs/PI-IncluiJobs)** — plataforma que conecta grupos vulneráveis a empresas com vagas voltadas à inclusão e diversidade.
+- **[Plataforma de teleconsultas — Challenge Hospital das Clínicas](https://github.com/celoselado/Challenge-HospitalDasClinicas)** — solução para reduzir o absenteísmo em saúde digital e apoiar usuários com dificuldades tecnológicas. [Demo](https://celoselado.github.io/Challenge-HospitalDasClinicas/)
+- **[HidrataAlerta](https://github.com/celoselado/Global-Solution-HidrataAlerta)** — aplicativo educativo e preventivo para proteção da população durante ondas de calor extremo. [Demo](https://celoselado.github.io/Global-Solution-HidrataAlerta/)
+- **[Portfólio](https://celoselado.github.io)** — meu site pessoal com projetos e trajetória. ([código](https://github.com/celoselado/celoselado.github.io))
 
-<div align="center">
-  <a href="mailto:malexandresantos@hotmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/celoselado/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+## Contato
 
-<a href="https://celoselado.github.io" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" /> 
-</a>
-</div>
-
-<hr/>
-
-<h2 align="center">🚀 Languages-Frameworks-Tools 🚀</h2>
-<br/>
-<div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react,typescript,java,spring,angular,bootstrap,mysql&perline=5" /><br>
-</div>
-
-<br/>
-<hr/>
-
-<div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <br>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/celoselado/celoselado/output/github-contribution-grid-snake.svg" />
-
-  <br/><br/><br/>
-</div>
-
-<hr/>
-
-
-<h2 align="center">🎯 Stats 🎯</h2>
-<br>
-<div align=center>
-  <img width=420 src="https://github-readme-stats.vercel.app/api?username=celoselado&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-  <img width=350 src="https://github-readme-stats.vercel.app/api/top-langs/?username=celoselado&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
-</div>
-
-<br/><br/>
-
-<hr/>
-
-<br/>
-    
-
+- 💼 [LinkedIn](https://www.linkedin.com/in/celoselado/)
+- 🌐 [Portfólio](https://celoselado.github.io)
